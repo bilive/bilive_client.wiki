@@ -1,1 +1,1 @@
-Welcome to the bilive_client wiki!
+这是一个没什么营养的 wiki
